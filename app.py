@@ -39,13 +39,12 @@ def main() :
             continue
         
         cv2.drawContours(result, [contour], -1, (0, 255, 0), 3)
-         
-        '''   
+          
         for point in  approx :
             x = point[0][0]
             y = point[0][1]
             cv2.circle(result, (x, y), 5, (255, 0, 255), -1)
-        '''
+
     
     # 6. 결과 출력
     cv2.imshow("Result", result)
